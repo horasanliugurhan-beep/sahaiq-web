@@ -25,7 +25,7 @@ Biri kod yazdıysa diğeri inceler. Kimse kendi PR'ını onaylamaz.
 - Sır (API anahtarı, token, şifre, tenant adresi) commit edilmez.
 - Yeni bağımlılık, ücretli servis, sunucu ya da dış servise veri gönderen kod: önce issue aç, Uğurhan onaylasın.
 - Site ve README yalnızca bugün gerçekten çalışan şeyi anlatır. Çalışmayan özellik "yol haritası" olarak yazılır.
-- Kullanıcıya gösterilen metin Türkçe ve doğal; Türkçe karakterler eksiksiz.
+- Kullanıcıya gösterilen metin Türkçe ve doğal; Türkçe karakterler eksiksiz. Tek istisna: `en.html` (İngilizce özet).
 - Ana sayfadaki "Bugünün listesi" ve brifing örneği, demonun gerçek hesap çıktısıdır. Değiştirilecekse demodan yeniden alınır, elle uydurulmaz.
 - Aile ve kişisel içerik bu siteye eklenmez.
 
@@ -33,6 +33,7 @@ Biri kod yazdıysa diğeri inceler. Kimse kendi PR'ını onaylamaz.
 
 - `index.html` — ana sayfa (hero'daki sıralama animasyonu sayfa sonundaki küçük betikte)
 - `sss.html`, `hakkinda.html`, `sahaiq-nasil-kurdum.html` — iç sayfalar (FAQ ve kişi JSON-LD'si içerir)
+- `en.html` — İngilizce özet sayfası. Ana sayfadaki durum, yol haritası ya da liste örneği değişirse burası da güncellenir.
 - `assets/site.css` — tüm sayfaların ortak stili. Değiştirince HTML'deki `site.css?v=N` sürümünü bir artırın, yoksa tarayıcılar eski dosyayı gösterir.
 - `llms.txt`, `sitemap.xml`, `robots.txt` — arama motorları ve yapay zekâ botları için
 

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SahaIQ · Sales analytics for field sales teams</title>
+<meta name="description" content="SahaIQ is a sales analytics tool for B2B field sales teams. It reads a sales export, finds customers who have gone quiet or are buying less, and builds a ranked call list with a reason for each name.">
+<link rel="canonical" href="https://sahaiq.app/en.html">
+<link rel="alternate" hreflang="tr" href="https://sahaiq.app/">
+<link rel="alternate" hreflang="en" href="https://sahaiq.app/en.html">
+<link rel="alternate" hreflang="x-default" href="https://sahaiq.app/">
+<meta name="theme-color" content="#262b31">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Archivo.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"SahaIQ · Sales analytics for field sales teams","url":"https://sahaiq.app/en.html","inLanguage":"en","about":{"@type":"SoftwareApplication","@id":"https://sahaiq.app/#kurulus","name":"SahaIQ","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://sahaiq.app/"},"author":{"@type":"Person","@id":"https://sahaiq.app/hakkinda.html#kisi","name":"Uğurhan Horasanlı","alternateName":"Ugurhan Horasanli","url":"https://sahaiq.app/hakkinda.html"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-row">
+  <a class="mark" href="en.html" aria-label="SahaIQ home">Saha<span>IQ</span></a>
+  <nav class="site-nav" aria-label="Site">
+    <a href="#how">How it works</a>
+    <a href="#status">Status</a>
+    <a href="index.html" lang="tr" hreflang="tr" aria-label="TR: Türkçe sürüm">TR</a>
+    <a class="nav-cta" href="https://horasanliugurhan-beep.github.io/sahaiq/">Live demo</a>
+  </nav>
+</div></header>
+
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="hero-title"><div class="wrap">
+  <div class="hero-text">
+    <h1 id="hero-title">Know who to call first, and why.</h1>
+    <div class="hero-side">
+      <p class="lead">SahaIQ reads your sales export, finds the customers who have gone quiet or are buying less, and writes down the reason for each one. Who you call is still your decision.</p>
+      <div class="actions">
+        <a class="btn" href="https://horasanliugurhan-beep.github.io/sahaiq/">Open the live demo</a>
+        <a class="btn btn-quiet" href="#how">How it works</a>
+      </div>
+      <p class="small">The demo opens with 40 fictional dealers and its interface is in Turkish. You can also load your own Excel or CSV file; it never leaves your browser.</p>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="window">
+      <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>SahaIQ · Call list</span></div>
+      <div class="win-body">
+        <div class="win-side">
+          <div><p class="tally-total">29</p><p>names on today's call list</p></div>
+          <div><p class="tally-title">By priority</p>
+            <ul class="tally">
+              <li><span><span class="dot" style="background:#e0705e"></span>Today</span><b>17</b></li>
+              <li><span><span class="dot" style="background:#e39a52"></span>This week</span><b>6</b></li>
+              <li><span><span class="dot" style="background:#7fbf8f"></span>When you can</span><b>6</b></li>
+            </ul>
+          </div>
+          <p class="src">From the sales records of 40 fictional dealers. No figure was typed in by hand.</p>
+        </div>
+        <div class="route">
+          <div class="preview-meta"><span>Demo preview</span><span>Data as of 27 September 2026</span></div>
+          <div class="route-head">
+            <h2 id="queue-title">Six stops on today's route</h2>
+          </div>
+          <ol class="queue" id="queue" aria-labelledby="queue-title">
+      <li><span class="rk">#1</span><div><span class="who" lang="tr">Kurgu Bulut Jant &amp; Lastik</span><span class="why">Used to buy regularly, silent for 54 days</span></div><span class="when p3">Today</span></li>
+      <li><span class="rk">#2</span><div><span class="who" lang="tr">Kurgu Ufuk Oto Lastik</span><span class="why">Used to buy regularly, silent for 53 days</span></div><span class="when p3">Today</span></li>
+      <li><span class="rk">#8</span><div><span class="who" lang="tr">Kurgu Ege Lastik Merkezi</span><span class="why">Net sales in the last 90 days are down 95% on the previous 90 (returns included)</span></div><span class="when p3">Today</span></li>
+      <li><span class="rk">#18</span><div><span class="who" lang="tr">Kurgu İnci Jant &amp; Lastik</span><span class="why">Loyal customer, no purchase for 31 days (target: 30 days)</span></div><span class="when p2">This week</span></li>
+      <li><span class="rk">#19</span><div><span class="who" lang="tr">Kurgu Defne Jant &amp; Lastik</span><span class="why">New customer: first purchases made, relationship not settled yet</span></div><span class="when p2">This week</span></li>
+      <li><span class="rk">#24</span><div><span class="who" lang="tr">Kurgu Çam Jant &amp; Lastik</span><span class="why">Inactive for a long time (172 days)</span></div><span class="when p1">When you can</span></li>
+    </ol>
+          <p class="route-foot">Actual output calculated from fictional demo data, translated from Turkish. "Kurgu" means "fictional". The # number is the dealer's place on the 29-name call list; the stops in between are not shown here.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="problem"><div class="wrap statement-row">
+  <h2>The problem</h2>
+  <p class="statement">A field sales rep with a hundred or more accounts mostly decides from memory who to call each morning. Customers who quietly stop ordering are noticed too late. SahaIQ turns the sales records a company already has into a ranked call list.</p>
+</div></section>
+
+<section class="section" id="how"><div class="wrap">
+  <h2>From file to call list in four steps</h2>
+  <p class="intro">It doesn't matter which system you use. Wherever the data comes from, it goes through the same checks and the same calculation.</p>
+  <ol class="steps">
+      <li><h3>Bring your data</h3><p>Excel, CSV or a table copied from an ERP screen. Common Turkish ERP column names are recognised automatically.</p></li>
+      <li><h3>Checks first</h3><p>If a date can't be read, a customer code appears under two names or a row is broken, the analysis stops and shows the line number.</p></li>
+      <li><h3>Calculation</h3><p>For each customer: last purchase, purchase frequency, revenue, and the last 90 days against the 90 before. Returns don't count as purchases.</p></li>
+      <li><h3>List and briefing</h3><p>A call list in priority order and a morning briefing. You can copy it, download it as .txt or open it in WhatsApp; nothing is sent automatically.</p></li>
+    </ol>
+</div></section>
+
+<section class="section" id="status"><div class="wrap">
+  <h2>What works today, what comes next</h2>
+  <p class="intro">SahaIQ is at an early stage. It is being built as a paid SaaS product and has no paying customers yet.</p>
+  <div class="scope">
+      <div>
+        <h3>Working today</h3>
+        <ul>
+          <li>Analysis from Excel, CSV and pasted tables</li>
+          <li>RFM segments and a 90-day decline signal</li>
+          <li>Call list with reasons and a verified briefing</li>
+          <li>Read-only connector for Claude (fictional data)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Left out on purpose</h3>
+        <ul>
+          <li>Price, stock and campaign suggestions</li>
+          <li>AI producing figures or making decisions</li>
+          <li>Silently skipping a broken row and carrying on</li>
+        </ul>
+      </div>
+      <div>
+        <h3>On the roadmap</h3>
+        <ul>
+          <li>Questions in plain language, with figures still coming from SahaIQ's own calculation</li>
+          <li>A briefing that arrives by itself every morning</li>
+          <li>Churn prediction with machine learning</li>
+          <li>User accounts and saved data for teams</li>
+        </ul>
+      </div>
+    </div>
+</div></section>
+
+<section class="section" id="founder"><div class="wrap">
+  <figure class="quote">
+    <figcaption><a href="hakkinda.html" hreflang="tr">Uğurhan Horasanlı</a><br>Sole founder and developer<br>Istanbul, Türkiye<br>Self-funded<br><a href="mailto:info@sahaiq.app">info@sahaiq.app</a></figcaption>
+    <blockquote><p>With more than a hundred customers, the answer to "who should I call first today?" is usually left to memory. I built SahaIQ to have that answer ready every morning.</p></blockquote>
+  </figure>
+</div></section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <div class="foot-identity"><a class="mark" href="en.html" aria-label="SahaIQ home">Saha<span>IQ</span></a><p>SahaIQ is a sales analytics product for field sales teams. Founder and developer: <a href="hakkinda.html" hreflang="tr">Uğurhan Horasanlı</a> (Ugurhan Horasanli)</p></div>
+    <nav aria-label="Footer links"><a href="https://horasanliugurhan-beep.github.io/sahaiq/">Live demo</a><a href="index.html" lang="tr" hreflang="tr">Türkçe</a><a href="mailto:info@sahaiq.app">info@sahaiq.app</a><a href="gizlilik.html" hreflang="tr">Privacy (Turkish)</a><a href="https://github.com/horasanliugurhan-beep">GitHub</a></nav>
+  </div>
+</footer>
+</body>
+</html>
